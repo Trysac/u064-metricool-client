@@ -1,7 +1,6 @@
 # metricool-client
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-metricool-client)](https://pypi.org/project/trysac-metricool-client/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-metricool-client)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u064-metricool-client/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u064-metricool-client/actions/workflows/ci.yml)
 
 Typed Python client core for the Metricool API: schedule posts, page through comments, export them to CSV with formula-injection protection
@@ -15,10 +14,12 @@ sits behind a transport interface, which makes automation testable, and ships a 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-metricool-client
+pip install "git+https://github.com/Trysac/u064-metricool-client"
 # or
-uv add trysac-metricool-client
+uv add "git+https://github.com/Trysac/u064-metricool-client"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
